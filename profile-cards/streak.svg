@@ -14,10 +14,10 @@
   <text x="100" y="80" text-anchor="middle" class="num" fill="#cba6f7">447</text>
   <text x="100" y="116" text-anchor="middle" class="label" fill="#cba6f7">Общий вклад</text>
   <text x="100" y="146" text-anchor="middle" class="dates" fill="#bac2de">26 сент. 2024 г. - Сейчас</text>
-  <text x="300" y="80" text-anchor="middle" class="num" fill="#94e2d5">20</text>
+  <text x="300" y="80" text-anchor="middle" class="num" fill="#94e2d5">21</text>
   <text x="300" y="116" text-anchor="middle" class="label" fill="#94e2d5">Текущая серия</text>
-  <text x="300" y="146" text-anchor="middle" class="dates" fill="#bac2de">10 нояб. - 29 нояб.</text>
-  <text x="500" y="80" text-anchor="middle" class="num" fill="#cba6f7">20</text>
+  <text x="300" y="146" text-anchor="middle" class="dates" fill="#bac2de">10 нояб. - 30 нояб.</text>
+  <text x="500" y="80" text-anchor="middle" class="num" fill="#cba6f7">21</text>
   <text x="500" y="116" text-anchor="middle" class="label" fill="#cba6f7">Самая длинная серия</text>
-  <text x="500" y="146" text-anchor="middle" class="dates" fill="#bac2de">10 нояб. - 29 нояб.</text>
+  <text x="500" y="146" text-anchor="middle" class="dates" fill="#bac2de">10 нояб. - 30 нояб.</text>
 </svg>
