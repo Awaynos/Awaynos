@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,js,ts,html,css,qt,electron,git,github,vscode,windows" height="40" alt="Python, JavaScript, TypeScript, HTML, CSS, Qt, Electron, Git, GitHub, VS Code, Windows">
+  <img src="https://skillicons.dev/icons?i=rust,postgres,py,js,ts,html,css,qt,electron,git,github,vscode,windows" height="40" alt="Rust, PostgreSQL, Python, JavaScript, TypeScript, HTML, CSS, Qt, Electron, Git, GitHub, VS Code, Windows">
   &nbsp;
   <img src="https://raw.githubusercontent.com/Awaynos/Awaynos/main/assets/icons/qml.svg" height="40" alt="QML">
   &nbsp;
@@ -32,7 +32,7 @@
 | | |
 |---|---|
 | **Направления** | Приложения и утилиты для Windows и Linux · инструменты для Telegram · сетевые решения · разработка сайтов · интеграция и обучение ИИ |
-| **Основной стек** | Python (PySide6, Telethon) · JavaScript / Electron · TypeScript |
+| **Основной стек** | Python (PySide6, Telethon) · JavaScript / Electron · TypeScript · Rust · PostgreSQL |
 | **Платформа** | Windows / Linux |
 | **Подход** | Прикладные инструменты под конкретную задачу: портативные, без лишних зависимостей |
 | **Лицензии** | Открытый исходный код (MIT, PolyForm Noncommercial) |

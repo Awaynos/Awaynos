@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,js,ts,html,css,qt,electron,git,github,vscode,windows" height="40" alt="Python, JavaScript, TypeScript, HTML, CSS, Qt, Electron, Git, GitHub, VS Code, Windows">
+  <img src="https://skillicons.dev/icons?i=rust,postgres,py,js,ts,html,css,qt,electron,git,github,vscode,windows" height="40" alt="Rust, PostgreSQL, Python, JavaScript, TypeScript, HTML, CSS, Qt, Electron, Git, GitHub, VS Code, Windows">
   &nbsp;
   <img src="https://raw.githubusercontent.com/Awaynos/Awaynos/main/assets/icons/qml.svg" height="40" alt="QML">
   &nbsp;
@@ -32,7 +32,7 @@
 | | |
 |---|---|
 | **Focus** | Apps and utilities for Windows and Linux · Telegram tools · networking solutions · web development · AI integration and training |
-| **Core stack** | Python (PySide6, Telethon) · JavaScript / Electron · TypeScript |
+| **Core stack** | Python (PySide6, Telethon) · JavaScript / Electron · TypeScript · Rust · PostgreSQL |
 | **Platform** | Windows / Linux |
 | **Approach** | Practical tools built for a specific job: portable, with no unnecessary dependencies |
 | **Licenses** | Open source (MIT, PolyForm Noncommercial) |
